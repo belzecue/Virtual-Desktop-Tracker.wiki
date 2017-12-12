@@ -1,3 +1,3 @@
 Welcome to the VDTracker wiki!
 
-* [[Inifile]] configuration
+* [[INI-file]] configuration
