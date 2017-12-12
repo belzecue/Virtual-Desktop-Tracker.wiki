@@ -1,0 +1,63 @@
+# INI-file Configuration
+Manage your virtual desktop backgrounds with this ini-file, which gets created automatically in the same directory as the executable.  I haven't built config management into the UI and probably won't, because it's simple enough to edit this ini-file by hand.
+
+Let's walk through this example, which has been slightly modified after creation.
+
+```
+[VD0]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=C:\Users\dev1\Pictures\8292275241022d49089ec6d746504d6f (1).gif
+[Help]
+wallpaperStyles=Stretched:2, Centered:0, Tiled:0, Fill:10, Fit:6
+tileWallpaper=Tiled:1, Not Tiled:0
+[Application]
+fileVersion=1.0.6555.38157
+[VD1]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/vlcsnap-error138.png
+[VD2]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/tumblr_static_retro-gaming-wallpapers-hdretro-gaming-wallpaper-anyone-b5012k7c.jpg
+[VD3]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/8292275241022d49089ec6d746504d6f (1).gif
+[VD4]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/8292275241022d49089ec6d746504d6f (1).gif
+[VD5]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/8292275241022d49089ec6d746504d6f (1).gif
+[VD6]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/8292275241022d49089ec6d746504d6f (1).gif
+[VD7]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/8292275241022d49089ec6d746504d6f (1).gif
+[VD8]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/8292275241022d49089ec6d746504d6f (1).gif
+[VD9]
+wallpaperStyle=10
+tileWallpaper=0
+wallpaper=file:///C:/Users/dev1/Pictures/8292275241022d49089ec6d746504d6f (1).gif
+```
+## [VD0]
+This section records your original desktop background image and settings, and these settings get restored when you exit the program.
+
+**Do not alter the values in this section**.
+## [Help]
+A cheat-sheet with values to use when setting the wallpaper style and tiling.
+## [Application]
+This section simply records the program version used to create the ini-file.
+## [VD1-9]
+You can modify any of these sections for individual virtual desktops.
+
