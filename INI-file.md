@@ -53,7 +53,7 @@ tileWallpaper=0
 wallpaper=file:///C:/Users/dev1/Pictures/8292275241022d49089ec6d746504d6f (1).gif
 ```
 ## [VD0]
-This section records your original desktop background image and settings, and these settings get restored when you exit the program.
+This section records your original desktop background image and settings.  These settings get restored when you exit the program.
 
 **Do not alter the values in this section**.
 ## [Help]
