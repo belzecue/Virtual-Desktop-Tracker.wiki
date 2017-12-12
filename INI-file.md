@@ -1,4 +1,6 @@
 # INI-file Configuration
+_New in Release 1.1: individual background images per virtual desktop._
+
 Manage your virtual desktop backgrounds with this ini-file, which gets created automatically in the same directory as the executable.  I haven't built config management into the UI and probably won't, because it's simple enough to edit this ini-file by hand.
 
 Let's walk through this example, which has been slightly modified after creation.
