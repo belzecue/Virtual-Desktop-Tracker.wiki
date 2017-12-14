@@ -10,12 +10,15 @@ Let's walk through this example, which has been slightly modified after creation
 wallpaperStyle=10
 tileWallpaper=0
 wallpaper=C:\Users\dev1\Pictures\8292275241022d49089ec6d746504d6f (1).gif
+
 [Help]
 wallpaperStyles=Stretched:2, Centered:0, Tiled:0, Fill:10, Fit:6
 tileWallpaper=Tiled:1, Not Tiled:0
+
 [Application]
 fileVersion=1.0.6555.38157
 balloonTips=No
+
 [VD1]
 wallpaperStyle=10
 tileWallpaper=0
