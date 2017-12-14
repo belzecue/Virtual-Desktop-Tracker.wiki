@@ -19,10 +19,12 @@ fileVersion=1.0.6555.38157
 wallpaperStyle=10
 tileWallpaper=0
 wallpaper=file:///C:/Users/dev1/Pictures/vlcsnap-error138.png
+desktopName=Main
 [VD2]
 wallpaperStyle=10
 tileWallpaper=0
 wallpaper=file:///C:/Users/dev1/Pictures/tumblr_static_retro-gaming-wallpapers-hdretro-gaming-wallpaper-anyone-b5012k7c.jpg
+desktopName=Gaming
 [VD3]
 wallpaperStyle=10
 tileWallpaper=0
@@ -61,7 +63,7 @@ A cheat-sheet with values to use when setting the wallpaper style and tiling.
 ## [Application]
 This section simply records the program version used to create the ini-file.
 ## [VD1-9]
-This is where you can modify any of these sections for each virtual desktop.  Upon ini-file creation, all desktops inherit the background settings from the original desktop.  In this example, desktops 1 and 2 have customized backgrounds.
+This is where you can modify any of these sections for each virtual desktop.  Upon ini-file creation, all desktops inherit the background settings from the original desktop.  In this example, desktops 1 and 2 have customized backgrounds and custom names.
 
 Note that the wallpaper value is in URI format, not a typical Windows file path.  This means you can directly fetch images from the internet to display on your virtual desktops.  For example, you could use the value "https://i.kinja-img.com/gawker-media/image/upload/s--SGy28oLt--/c_scale,fl_progressive,q_80,w_800/lckyh1rlvnz5b8zxgype.jpg".  However, if you simply want to display an image from your harddrive, use the "file:///" prefix as shown in the default settings.
 
