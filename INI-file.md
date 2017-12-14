@@ -15,6 +15,7 @@ wallpaperStyles=Stretched:2, Centered:0, Tiled:0, Fill:10, Fit:6
 tileWallpaper=Tiled:1, Not Tiled:0
 [Application]
 fileVersion=1.0.6555.38157
+balloonTips=No
 [VD1]
 wallpaperStyle=10
 tileWallpaper=0
@@ -61,7 +62,8 @@ This section records your original desktop background image and settings.  These
 ## [Help]
 A cheat-sheet with values to use when setting the wallpaper style and tiling.
 ## [Application]
-This section simply records the program version used to create the ini-file.
+This section records the program version used to create the ini-file.
+Here, you can control displaying balloon-tip notifications when changing desktops.  To disable balloon notifications, set the value 'balloonTips=No'.  You can also use 'false' or '0'.
 ## [VD1-9]
 This is where you can modify any of these sections for each virtual desktop.  Upon ini-file creation, all desktops inherit the background settings from the original desktop.  In this example, desktops 1 and 2 have customized backgrounds and custom names.
 
