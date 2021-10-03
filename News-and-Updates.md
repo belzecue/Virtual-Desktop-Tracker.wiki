@@ -9,4 +9,4 @@ https://www.howtogeek.com/719126/windows-10s-virtual-desktops-are-getting-custom
 
 > Your chosen background will appear both on that virtual desktop and in the thumbnails on the Task View screen.
 
-I hope the new feature makes my Virtual Desktop Tracker utility redundant.  Until then it will keep filling this Windows Virtual Desktop feature gap.
+I hope the new feature makes my Virtual Desktop Tracker utility redundant.  Until then it will keep filling this Windows Virtual Desktop feature gap for releases prior to 21H2.
