@@ -1,6 +1,6 @@
 # March 2022
 
-* Fixed an issue with icon disappearing on startup if no background set.
+* Fixed an issue with icon disappearing on startup if no background set. See release [1.5.8127](https://github.com/belzecue/Virtual-Desktop-Tracker/releases/tag/v1.5).
 
 # March 2021
 ## Microsoft Windows Finally Gets Per Desktop Backgrounds!
