@@ -1,3 +1,7 @@
+# March 2022
+
+* Fixed an issue with icon disappearing on startup if no background set.
+
 # March 2021
 ## Microsoft Windows Finally Gets Per Desktop Backgrounds!
 
