@@ -70,7 +70,7 @@ Here, you can control displaying balloon-tip notifications when changing desktop
 ## [VD1-9]
 This is where you can modify any of these sections for each virtual desktop.
 
-You can add a desktop name to any VD section, which will display in the tooltip and notification, e.g.
+You can add a desktop name which will display in the tooltip and notification, e.g.
 
 desktopName=Gaming
 
