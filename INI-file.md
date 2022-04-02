@@ -65,9 +65,16 @@ This section records your original desktop background image and settings.  These
 A cheat-sheet with values to use when setting the wallpaper style and tiling.
 ## [Application]
 This section records the program version used to create the ini-file.
+
 Here, you can control displaying balloon-tip notifications when changing desktops.  To disable balloon notifications, set the value 'balloonTips=No'.  You can also use 'false' or '0'.
 ## [VD1-9]
-This is where you can modify any of these sections for each virtual desktop.  Upon ini-file creation, all desktops inherit the background settings from the original desktop.  In this example, desktops 1 and 2 have customized backgrounds and custom names.
+This is where you can modify any of these sections for each virtual desktop.
+
+You can add a desktop name to any VD section, which will display in the tooltip and notification, e.g.
+
+desktopName=Gaming
+
+Upon ini-file creation, all desktops inherit the background settings from the original desktop.  In this example, desktops 1 and 2 have customized backgrounds and custom names.
 
 Note that the wallpaper value is in URI format, not a typical Windows file path.  This means you can directly fetch images from the internet to display on your virtual desktops.  For example, you could use the value "https://i.kinja-img.com/gawker-media/image/upload/s--SGy28oLt--/c_scale,fl_progressive,q_80,w_800/lckyh1rlvnz5b8zxgype.jpg".  However, if you simply want to display an image from your harddrive, use the "file:///" prefix as shown in the default settings.
 
