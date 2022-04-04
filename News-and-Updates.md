@@ -1,4 +1,9 @@
 # March 2022
+
+## March 4 - v1.7
+
+* Several small fixes. See release [1.7](https://github.com/belzecue/Virtual-Desktop-Tracker/releases/tag/v1.7)
+
 ## March 4 - v1.6
 
 * Added more options to tasktray item. Removed buggy UNC paths: can only load pics from local drives now. See release [1.6.8129](https://github.com/belzecue/Virtual-Desktop-Tracker/releases/tag/v1.6)
