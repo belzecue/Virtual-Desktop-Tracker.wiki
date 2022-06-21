@@ -15,6 +15,8 @@
 # March 2021
 ## Microsoft Windows Finally Gets Per Desktop Backgrounds!
 
+[UPDATE June 2022: NOPE! Turns out Microsoft only made this feature available in a development build.  It seems Microsoft decided NOT to include this feature in Windows 10 and instead make it exclusive to Windows 11.]
+
 https://www.howtogeek.com/719126/windows-10s-virtual-desktops-are-getting-custom-wallpaper-backgrounds/
 
 > This change is part of Windows 10 Insider build 21337, which was released on March 17, 2021. It will likely appear in a stable form in Windows 10’s 21H2 Update, which is planned for release in the latter half of 2021—likely in October 2021.
