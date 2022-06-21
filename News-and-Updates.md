@@ -13,9 +13,9 @@
 * Fixed an issue with icon disappearing on startup if no background set. See release [1.5.8127](https://github.com/belzecue/Virtual-Desktop-Tracker/releases/tag/v1.5).
 
 # March 2021
-## Microsoft Windows Finally Gets Per Desktop Backgrounds!
+## Windows 10 Finally Gets Per Desktop Backgrounds!
 
-[UPDATE June 2022: NOPE! Turns out Microsoft only made this feature available in a development build.  It seems Microsoft decided NOT to include this feature in Windows 10 and instead make it exclusive to Windows 11.]
+[UPDATE June 2022: NOPE! Turns out Microsoft only made this feature available in a development build and instead decided to make it exclusive to Windows 11.]
 
 https://www.howtogeek.com/719126/windows-10s-virtual-desktops-are-getting-custom-wallpaper-backgrounds/
 
